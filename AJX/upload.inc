@@ -275,7 +275,7 @@ uploadFilesDebug($ctxt.'SUCCESS');
 
 					// Handle person or material picture upload?
 					$hpmu=0;
-					if(($utype == 'pic') && strlen((string)$uparam))
+					if(($utype == 'pic') && strlen((string)$uparam) && isset($GLOBALS['fxpglobals']['user']) && ($GLOBALS['fxpglobals']['user'] > 0) && isset($GLOBALS['fxpglobals']['client']) && ($GLOBALS['fxpglobals']['client'] > 0))
 					{
 						$hpmu=-1;
 						// PER|120|3|18471|...
